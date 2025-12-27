@@ -1,0 +1,585 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    /* border: 2px solid blue; */
+    /* padding: 30px; */
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(59, 67, 70);
+    border-bottom: 1px solid rgb(156, 150, 150);
+}
+.main_container{
+    /* border: 2px solid red; */
+    height: 100px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 20px 100px; */
+}
+
+/* .main_head{ */
+    /* border: 2px solid green; */
+/* } */
+.main_head h1 a{
+    text-decoration: none;
+    font-size: 40px;
+    color: white;
+}
+
+.main_head h1 a:hover{
+    color: wheat;
+}
+
+.nav2_items{
+    /* border: 2px solid yellowgreen; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.nav2_items ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
+.nav2_items ul li{
+    list-style: none;
+}
+
+.nav2_items ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(216, 203, 203);
+}
+.nav2_items ul li a:hover{
+    color: white;
+}
+
+/* second section css starts here */
+
+.second_container{
+    /* border: 2px solid red; */
+    /* padding: 30px; */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(59, 67, 70);
+    border-bottom: 1px solid rgb(156, 150, 150);
+}
+.second_sub_container{
+    /* border: 2px solid blue; */
+    /* padding: 20px 100px; */
+    height: 350px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left_container{
+    /* border: 2px solid yellow; */
+    height: 250px;
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.left_container h1{
+    /* text-decoration: none; */
+    color: white;
+}
+
+.left_container button{
+    height: 50px;
+    width: 200px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(223, 26, 26);
+    color: white;
+    cursor: pointer;
+    /* transition: all;
+    transition-duration: 2s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 0s; */
+
+}
+
+.left_container button:hover{
+    background-color: red;
+    color: white;
+    font-size: 17px;
+    transition: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in-out;
+    transition-delay: 0s;
+    /* width: 250px; */
+}
+
+.right_container{
+    /* border: 2px solid blue; */
+    height: 250px;
+    width: 45%;
+}
+
+.right_container img{
+    border: 15px solid white;
+    height: 100%;
+    width: 100%;
+}
+
+/* second section ends here */
+
+/* * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} */
+
+.card_main_container {
+    /* border: 2px solid blue; */
+    border-bottom: gray;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(59, 67, 70);
+}
+
+.card_sub_container {
+    /* border: 2px solid green; */
+    height: 350px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cards {
+    /* border: 2px solid red; */
+    height: 350px;
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+
+.cards h2 {
+    color: white;
+}
+
+.cards p {
+    color: white;
+    line-height: 25px;
+    font-size: 18px;
+}
+
+.cards img {
+    border: 10px solid white;
+    height: 150px;
+    width: 100%;
+}
+
+/* second_container starts here */
+
+.second_main_container {
+    /* border: 2px solid red; */
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.second_sub_container {
+    /* border: 2px solid blue; */
+    height: 500px;
+    width: 90%;
+}
+
+.second_cards {
+    /* border: 2px solid black; */
+    height: 500px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cards1 {
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+    padding: 30px;
+    box-shadow: 4px 4px 4px rgb(206, 205, 205);
+}
+
+.card1_heading {
+    /* border: 2px solid chartreuse; */
+    height: 80px;
+    width: 100%;
+    gap: 5px;
+}
+
+.card1_heading p {
+    font-size: 20px;
+    word-spacing: 10px;
+}
+
+.card1_img {
+    /* border: 2px solid white; */
+    height: 150px;
+    width: 100%;
+}
+
+.card1_img img {
+    height: 100%;
+    width: 100%;
+
+}
+
+.card1_content {
+    /* border: 2px solid chocolate; */
+    height: 180px;
+    width: 100%;
+}
+
+.card1_content p {
+    font-size: 20px;
+    word-spacing: 10px;
+    line-height: 30px;
+}
+
+.cards2 {
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+    padding: 30px;
+    box-shadow: 4px 4px 4px rgb(206, 205, 205);
+}
+
+.card2_heading {
+    /* border: 2px solid chartreuse; */
+    height: 80px;
+    width: 100%;
+    gap: 5px;
+}
+
+.card2_heading p {
+    font-size: 20px;
+    word-spacing: 10px;
+}
+
+.icon_content {
+    border-bottom: 1px solid rgb(230, 226, 226);
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+}
+
+.icon_content i {
+    color: red;
+    font-size: 30px;
+}
+
+.icon_content p {
+    font-size: 20px;
+}
+
+.cards3 {
+    /* border: 2px solid red; */
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 20px;
+    padding: 30px;
+    box-shadow: 4px 4px 4px rgb(206, 205, 205);
+
+}
+
+.card3_heading {
+    /* border: 2px solid chartreuse; */
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 15px;
+    flex-direction: column;
+
+}
+
+.card3_heading p {
+    font-size: 20px;
+    word-spacing: 10px;
+}
+
+.card3_containers {
+    /* border: 2px solid red; */
+    height: 130px;
+    width: 100%;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    gap: 10px;
+    border-bottom: 1px solid rgb(230, 226, 226);
+}
+
+.container1_sub1 {
+    /* border: 2px solid black; */
+    height: 100px;
+    width: 25%;
+}
+
+.container1_sub1 img {
+    height: 100%;
+    width: 100%;
+}
+
+.container2_sub1 {
+    /* border: 2px solid black; */
+    height: 100px;
+    width: 25%;
+}
+
+.container2_sub1 img {
+    height: 100%;
+    width: 100%;
+}
+
+.container3_sub1 {
+    /* border: 2px solid black; */
+    height: 100px;
+    width: 25%;
+}
+
+.container3_sub1 img {
+    height: 100%;
+    width: 100%;
+}
+
+.container1_sub2 {
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 80%;
+    padding: 10px;
+}
+
+.container2_sub2 {
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 80%;
+    padding: 10px;
+}
+
+.container3_sub2 {
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 80%;
+    padding: 10px;
+}
+
+.name {
+    font-style: italic;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.position {
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} */
+
+.last_main_container {
+    /* border: 2px solid red; */
+    border-bottom: 1px solid rgb(230, 226, 226);
+    background-color: rgb(202, 202, 212);
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.last_sub_container {
+    /* border: 2px solid black; */
+    height: 350px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.card_container1 {
+    /* border: 2px solid blueviolet; */
+    height: 100%;
+    width: 60%;
+    padding: 30px;
+}
+
+.container1_heading {
+    /* border: 2px solid red; */
+    height: 10%;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 80px;
+    margin-bottom: 15px;
+}
+
+.container1_contents {
+    /* border: 2px solid blue; */
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.cards_container {
+    /* border: 2px solid crimson; */
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+
+.cards_contents ul li {
+    border-bottom: 1px solid rgb(230, 226, 226);
+    list-style: none;
+    line-height: 50px;
+}
+
+.cards_contents ul li a {
+    font-size: 21px;
+    color: grey;
+    word-spacing: 3px;
+}
+
+.cards_contents ul li a:hover {
+    text-decoration: none;
+}
+
+
+/* second card css starts here */
+
+
+.card_container2 {
+    /* border: 2px solid green; */
+    height: 100%;
+    width: 40%;
+    padding: 30px;
+}
+
+.container2_heading {
+    /* border: 2px solid red; */
+    height: 10%;
+    text-decoration: none;
+    font-size: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 80px;
+    margin-bottom: 15px;
+
+}
+
+.container2_contents {
+    /* border: 2px solid blue; */
+    height: 90%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+
+.container2_contents p {
+    text-decoration: none;
+    font-size: 25px;
+    color: gray;
+    line-height: 40px;
+    word-spacing: 4px;
+}
+
+/* last main container style ends here */
+
+/* -------------------------- */
+
+/* last container css starts here */
+
+
+.last_container {
+    /* border: 2px solid red; */
+    /* border-bottom: 1px solid rgb(230, 226, 226); */
+    background-color: rgb(202, 202, 212);
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.last2_sub_container {
+    /* border: 2px solid blue; */
+    height: 150px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.last2_sub_container p {
+    /* border: 2px solid white; */
+    color: rgb(165, 160, 160);
+    font-size: 21px;
+}
+
+.last2_sub_container p a {
+    color: rgb(165, 160, 160);
+}
+
+.last2_sub_container p a:hover {
+    text-decoration: none;
+}
